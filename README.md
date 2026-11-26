@@ -1,17 +1,66 @@
-# Emmanuel Orta — VSNARY
+# Emmanuel Orta · VSNARY
 
-I measure what AI crawlers actually receive from a site, and build the instruments that do it.
+**Agentic web verification · Open-source software · Independent research**
 
-This page is a register, not a portfolio: every claim links to where you can check it. Full register, proof table and research notes: [emmanuelorta.com](https://emmanuelorta.com/).
+I measure what AI crawlers actually receive from the web and build the instruments that make those measurements reproducible.
+
+[Website & research register](https://emmanuelorta.com/) · [CrawlCheck](https://crawlcheck.io/) · [ORCID](https://orcid.org/0009-0001-5269-1515) · [Sponsor open-source work](https://github.com/sponsors/emmanuelorta)
+
+## Flagship project — CrawlCheck
+
+[CrawlCheck](https://crawlcheck.io/) is a verification layer for the agentic web: signed, checkable evidence about what a website permits and serves to AI crawlers and agents.
+
+- **Reach:** can a crawler get in?
+- **Read:** what does it actually receive?
+- **Quote:** can an answer engine extract useful content?
+
+Try a free audit (no account required), reproduce the open readings, or explore the published data. Current measurement scope and counts are maintained in the dated canonical specification rather than duplicated here.
+
+| Resource | Start here |
+|---|---|
+| Hosted verification service | [crawlcheck.io](https://crawlcheck.io/) |
+| Open measurement engine | [crawlcheck-core](https://github.com/emmanuelorta/crawlcheck-core) |
+| Public dataset | [CrawlCheck data](https://crawlcheck.io/data) |
+| Canonical specification | [Current measurement scope](https://crawlcheck.io/spec/canonical.json) |
+| Developer clients | [JavaScript / TypeScript SDK](https://www.npmjs.com/package/@crawlcheck/sdk) · [Python SDK](https://pypi.org/project/crawlcheck/) |
+
+## Original public code
+
+| Project | What it does |
+|---|---|
+| [crawlcheck-core](https://github.com/emmanuelorta/crawlcheck-core) | Dependency-free robots.txt policy readers, crawler request verification, content and agent-surface checks. MIT. |
+| [PhotoFind-iOS](https://github.com/emmanuelorta/PhotoFind-iOS) | On-device photo and video search using SwiftUI, Vision OCR, PhotoKit and Core Spotlight. MIT. |
+| [terrarium-station-theme](https://github.com/emmanuelorta/terrarium-station-theme) | Published record of the original WordPress / WooCommerce storefront theme. MIT; legacy. |
+
+Install the open core or the SDKs:
+
+```sh
+npm install crawlcheck-core
+npm install @crawlcheck/sdk
+python -m pip install crawlcheck
+```
+
+[![crawlcheck-core tests](https://github.com/emmanuelorta/crawlcheck-core/actions/workflows/test.yml/badge.svg)](https://github.com/emmanuelorta/crawlcheck-core/actions/workflows/test.yml)
+
+## Research & reproducible evidence
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--5269--1515-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-5269-1515)
 
-## Currently building
+Papers, reports, software and datasets with persistent identifiers. See the [complete research register](https://emmanuelorta.com/) and [ORCID record](https://orcid.org/0009-0001-5269-1515).
 
-- **[CrawlCheck](https://crawlcheck.io/)** — the verification layer for the agentic web: one signed answer about any site that an AI agent can check before it reads, cites or acts. It fetches the site as 12 crawler identities and measures 47 sections across reach, read and quote. Free audit, no account. The findings are an open dataset: [crawlcheck.io/data](https://crawlcheck.io/data).
-- **[SpeciesVault](https://terrariumstation.com/nature-database)** — lineage registry for captive-bred animals: accession numbers, derived generation chains, Darwin Core export.
+- *Do AI Agents Stop Before Acting?* (2026) — [10.5281/zenodo.23682818](https://doi.org/10.5281/zenodo.23682818)
+- *Naming a Crawler Unblocks It: Rule Shadowing in robots.txt* (2026) — [10.5281/zenodo.23682816](https://doi.org/10.5281/zenodo.23682816)
+- *AI audit tools, Round 2* (2026), report and evidence — [10.5281/zenodo.24028270](https://doi.org/10.5281/zenodo.24028270)
+- *crawlcheck-core* 0.6.2 (software) — [10.5281/zenodo.24028272](https://doi.org/10.5281/zenodo.24028272)
+- CrawlCheck agentic-web census, weekly editions (dataset) — [10.5281/zenodo.23538914](https://doi.org/10.5281/zenodo.23538914)
+- CrawlCheck AI-use declarations, top 10,000 (dataset) — [10.5281/zenodo.23538920](https://doi.org/10.5281/zenodo.23538920)
 
-## Register
+## Other work
+
+**[SpeciesVault](https://terrariumstation.com/nature-database)** — a lineage registry for captive-bred animals, with accession numbers, derived generation chains and Darwin Core export.
+
+<details>
+<summary>Full property and business register</summary>
 
 | Property | What it is | Check it |
 |---|---|---|
@@ -28,24 +77,12 @@ This page is a register, not a portfolio: every claim links to where you can che
 | Supreme Excavation & Septic | Excavation and septic, Denver metro | [supremeexcavationdenver.com](https://supremeexcavationdenver.com/) |
 | Supreme Landscapers Denver | Landscape design and installation | [supremelandscapersdenver.com](https://supremelandscapersdenver.com/) |
 
-## Research
+</details>
 
-Papers, reports and datasets with DOIs, all listed on [ORCID](https://orcid.org/0009-0001-5269-1515):
+## Technical focus
 
-- *Do AI Agents Stop Before Acting?* (2026) — [10.5281/zenodo.23682818](https://doi.org/10.5281/zenodo.23682818)
-- *Naming a Crawler Unblocks It: Rule Shadowing in robots.txt* (2026) — [10.5281/zenodo.23682816](https://doi.org/10.5281/zenodo.23682816)
-- *AI audit tools, Round 2* (2026), report and evidence — [10.5281/zenodo.24028270](https://doi.org/10.5281/zenodo.24028270)
-- *crawlcheck-core* 0.6.2 (software) — [10.5281/zenodo.24028272](https://doi.org/10.5281/zenodo.24028272)
-- CrawlCheck agentic-web census, weekly editions (dataset) — [10.5281/zenodo.23538914](https://doi.org/10.5281/zenodo.23538914)
-- CrawlCheck AI-use declarations, top 10,000 (dataset) — [10.5281/zenodo.23538920](https://doi.org/10.5281/zenodo.23538920)
+JavaScript · TypeScript · PHP · Python SDKs · SwiftUI · Cloudflare Workers
 
-## Public code
+AI crawler verification, agentic web infrastructure, structured data, entity graphs, technical SEO, robots.txt, llms.txt, signed evidence and reproducible measurements.
 
-- [crawlcheck-core](https://github.com/emmanuelorta/crawlcheck-core) — the open readers behind CrawlCheck: robots.txt policy per crawler (114 named agents), user-agent group shadowing, request verification against operators' published IP ranges. MIT, no dependencies, tested against the live service.
-- [@crawlcheck/sdk](https://www.npmjs.com/package/@crawlcheck/sdk) and [crawlcheck on PyPI](https://pypi.org/project/crawlcheck/) — typed clients for the CrawlCheck API and the offline verifier for its signed answers.
-- [PhotoFind-iOS](https://github.com/emmanuelorta/PhotoFind-iOS) — search your Photos library by content (SwiftUI, Vision OCR, Core Spotlight).
-- [terrarium-station-theme](https://github.com/emmanuelorta/terrarium-station-theme) — the WordPress child theme behind terrariumstation.com.
-
-The open-source work is MIT licensed and free to use. If it saves you time, you can [sponsor it on GitHub](https://github.com/sponsors/emmanuelorta).
-
-Writes PHP, JavaScript, TypeScript. Local SEO, structured data and entity graphs, Cloudflare Workers, machine-file engineering (llms.txt, robots.txt, entity maps).
+This profile is a register, not a portfolio of unverifiable claims. The links above lead to the software, data, research or services themselves. If the open-source work saves you time, [support it through GitHub Sponsors](https://github.com/sponsors/emmanuelorta).
