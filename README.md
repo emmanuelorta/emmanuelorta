@@ -51,7 +51,7 @@ Papers, reports, software and datasets with persistent identifiers. See the [com
 - *Do AI Agents Stop Before Acting?* (2026) — [10.5281/zenodo.23682818](https://doi.org/10.5281/zenodo.23682818)
 - *Naming a Crawler Unblocks It: Rule Shadowing in robots.txt* (2026) — [10.5281/zenodo.23682816](https://doi.org/10.5281/zenodo.23682816)
 - *AI audit tools, Round 2* (2026), report and evidence — [10.5281/zenodo.24028270](https://doi.org/10.5281/zenodo.24028270)
-- *crawlcheck-core* 0.6.2 (software) — [10.5281/zenodo.24028272](https://doi.org/10.5281/zenodo.24028272)
+- *crawlcheck-core* (software, archived releases; this DOI opens the newest one) — [10.5281/zenodo.24028271](https://doi.org/10.5281/zenodo.24028271)
 - CrawlCheck agentic-web census, weekly editions (dataset) — [10.5281/zenodo.23538914](https://doi.org/10.5281/zenodo.23538914)
 - CrawlCheck AI-use declarations, top 10,000 (dataset) — [10.5281/zenodo.23538920](https://doi.org/10.5281/zenodo.23538920)
 
