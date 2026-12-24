@@ -44,14 +44,14 @@ python -m pip install crawlcheck
 
 ## Research & reproducible evidence
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--5269--1515-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-5269-1515)
+ORCID iD: [0009-0001-5269-1515](https://orcid.org/0009-0001-5269-1515)
 
 Papers, reports, software and datasets with persistent identifiers. See the [complete research register](https://emmanuelorta.com/) and [ORCID record](https://orcid.org/0009-0001-5269-1515).
 
 - *Do AI Agents Stop Before Acting?* (2026) — [10.5281/zenodo.23682818](https://doi.org/10.5281/zenodo.23682818)
 - *Naming a Crawler Unblocks It: Rule Shadowing in robots.txt* (2026) — [10.5281/zenodo.23682816](https://doi.org/10.5281/zenodo.23682816)
 - *AI audit tools, Round 2* (2026), report and evidence — [10.5281/zenodo.24028270](https://doi.org/10.5281/zenodo.24028270)
-- *crawlcheck-core* 0.6.2 (software) — [10.5281/zenodo.24028272](https://doi.org/10.5281/zenodo.24028272)
+- *crawlcheck-core* (software, archived releases; this DOI opens the newest one) — [10.5281/zenodo.24028271](https://doi.org/10.5281/zenodo.24028271)
 - CrawlCheck agentic-web census, weekly editions (dataset) — [10.5281/zenodo.23538914](https://doi.org/10.5281/zenodo.23538914)
 - CrawlCheck AI-use declarations, top 10,000 (dataset) — [10.5281/zenodo.23538920](https://doi.org/10.5281/zenodo.23538920)
 
@@ -81,7 +81,7 @@ Papers, reports, software and datasets with persistent identifiers. See the [com
 
 ## Technical focus
 
-JavaScript · TypeScript · PHP · Python SDKs · SwiftUI · Cloudflare Workers
+JavaScript · TypeScript · PHP · Python SDKs · SwiftUI · Edge-deployed web services
 
 AI crawler verification, agentic web infrastructure, structured data, entity graphs, technical SEO, robots.txt, llms.txt, signed evidence and reproducible measurements.
 
