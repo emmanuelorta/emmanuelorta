@@ -44,7 +44,7 @@ python -m pip install crawlcheck
 
 ## Research & reproducible evidence
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--5269--1515-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-5269-1515)
+ORCID iD: [0009-0001-5269-1515](https://orcid.org/0009-0001-5269-1515)
 
 Papers, reports, software and datasets with persistent identifiers. See the [complete research register](https://emmanuelorta.com/) and [ORCID record](https://orcid.org/0009-0001-5269-1515).
 
@@ -81,7 +81,7 @@ Papers, reports, software and datasets with persistent identifiers. See the [com
 
 ## Technical focus
 
-JavaScript · TypeScript · PHP · Python SDKs · SwiftUI · Cloudflare Workers
+JavaScript · TypeScript · PHP · Python SDKs · SwiftUI · Edge-deployed web services
 
 AI crawler verification, agentic web infrastructure, structured data, entity graphs, technical SEO, robots.txt, llms.txt, signed evidence and reproducible measurements.
 
